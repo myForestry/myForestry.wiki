@@ -32,6 +32,8 @@ Primary dev libraries (not including an array of gulp, babel, and webpack plugin
               |-- ExampleContainer.jsx
           |-- reducers // - Redux reducers. Accept an action and return an updated state.
               |-- exampleReducer.js
+          |-- less // - All files responsible for styling.
+              |-- example.less
           app.js // - Root of the application.
           routes.js // - Exports an object that contains route definition and corresponding containers.
           store.js // - Establish a redux store and handle middleware.
