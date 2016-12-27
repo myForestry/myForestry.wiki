@@ -1,4 +1,3 @@
-# myForestry
 
 ## Nginx
 Nginx instructions to will be added here soon...
