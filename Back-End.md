@@ -32,7 +32,7 @@ Creates a new business. Must use admin web token in the `Authorization` header. 
 
 ##### /users/update
 Update a business based on id. Include the id in the body of the request, along with any properties to update. Note that after a user object saves to the database, the object will have the following schema:
-      {
+     ` {
          userName: '',
          password: '',
          admin: false,
@@ -46,5 +46,4 @@ Update a business based on id. Include the id in the body of the request, along 
             zip: #####,
             phone: ###-###-####
          }
-     }
-    
+     }`
