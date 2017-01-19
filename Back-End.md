@@ -1,8 +1,3 @@
-
-## Nginx
-Nginx instructions to will be added here soon...
-
-
 ## Routes
 
 ### Authorization
@@ -13,7 +8,7 @@ Login route that takes `userName` and `password` parameters. Returns a web token
 ##### /users/:id
 Returns single user by id.
 
-##### /users
+##### /users/all
 Returns all businesses. No authorization required.
 
 ##### /users/new
